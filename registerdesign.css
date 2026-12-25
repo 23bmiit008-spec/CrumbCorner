@@ -1,0 +1,164 @@
+/*fix body spacing so content is not hidden under fixed header
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f7;
+    margin: 0;
+    padding: 0;
+    padding-top: 120px;    ✅ push content below navbar 
+}
+
+ registration form container 
+.container {
+    background-image: url("images/backgroundregister.webp");
+    background-size: cover;
+    background-position: center;
+    width: 90%;           ✅ responsive instead of fixed 400px 
+    max-width: 500px;     ✅ looks better on big screen 
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    color: black;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);   small shadow 
+}
+
+ semi-transparent overlay 
+.opacity {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+ center heading 
+h2 {
+    margin: 0 0 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+ inputs full width 
+input, select {
+    width: 100%;    ✅ full width 
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+ buttons 
+button {
+    flex: 1;
+    background-color: white;
+    color: black;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+}
+
+.controal {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}*/
+
+
+
+
+
+/* Reset + body spacing */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f7;
+    margin: 0;
+    padding: 0;
+    /* ✅ Space equal to header height */
+    padding-top: var(--header-height, 80px);
+}
+
+/* Example fixed header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height, 80px);
+    /* ✅ same as body padding */
+    background: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* registration form container */
+.container {
+    background-image: url("images/backgroundregister.webp");
+    background-size: cover;
+    background-position: center;
+    width: 90%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    color: black;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* semi-transparent overlay */
+.opacity {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* center heading */
+h2 {
+    margin: 0 0 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+/* inputs full width */
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* buttons */
+button {
+    flex: 1;
+    background-color: white;
+    color: black;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+}
+
+.controal {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}

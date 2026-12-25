@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Map Test</title>
+    <script>
+        function initMap() {
+            new google.maps.Map(document.getElementById("map"), {
+                center: { lat: 21.1702, lng: 72.8311 },
+                zoom: 12,
+            });
+        }
+    </script>
+</head>
+
+<body>
+    <h3>Testing Google Maps</h3>
+    <div id="map" style="height:400px;"></div>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_REAL_API_KEY&callback=initMap" async defer></script>
+</body>
+
+</html>

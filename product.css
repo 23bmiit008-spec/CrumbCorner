@@ -1,0 +1,99 @@
+/* Categories Section */
+.categories {
+  margin-top: 50px;
+  /* adjust value as needed */
+}
+
+.categories {
+  padding: 6rem 5%;
+  text-align: center;
+  background: var(--bg-color);
+}
+
+.categories .title {
+  font-size: 2.5rem;
+  color: var(--black);
+  margin-bottom: 3rem;
+}
+
+.categories .title span {
+  color: var(--black);
+}
+
+.category-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.categories-section {
+  margin-top: 50px;
+}
+
+.category {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.category img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.category h3 {
+  margin: 1rem 0;
+  font-size: 1.5rem;
+  color: var(--black);
+}
+
+/* Hover effect */
+.category:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.category:hover h3 {
+  color: var(--main-color);
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 992px) {
+  .category-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .category-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 6 Oct 2025, 6:26:23 pm
+    Author     : Hemil Prajapati
+*/
+
+button {
+  flex: 1;
+  background-color: #f67280;
+  color: #fff5f7;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button:hover p {
+  background-color: var(--black);
+}
